@@ -1,2 +1,2 @@
-anthropic==0.40.*
+anthropic==0.109.*
 pytest==8.*
